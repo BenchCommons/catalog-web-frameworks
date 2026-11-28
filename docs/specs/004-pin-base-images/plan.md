@@ -10,7 +10,7 @@ For each distinct unpinned image, `docker buildx imagetools inspect <image>:late
 
 | Family | Files | New reference |
 |---|---|---|
-| alpine | `D/serverino`, `Go/fiber` (4), `Haskell/postgrest` | `alpine:3.24.4@sha256:f59abe65…` |
+| alpine | `D/serverino` (pinned by #16, same reference), `Go/fiber` (4), `Haskell/postgrest` | `alpine:3.24.4@sha256:f59abe65…` |
 | distroless | Rust (9: axum, chopin, ignitia, ohkami x4, rama), Dart (3), `JavaScript/just` | `gcr.io/distroless/<name>@sha256:…` (digest only) |
 | ffead | `C++/ffead-cpp/ffead-cpp-rust-thruster` | `sumeetchhetri/ffead-cpp-rust-base:6.0@…`. `:latest` does not exist in the registry |
 | digest only | `C++/oatpp` (4), `C++/userver` | `lganzzzo/ubuntu-cmake-mimalloc@…`, `ghcr.io/userver-framework/ubuntu-22.04-userver-pg@…` |
